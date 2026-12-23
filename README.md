@@ -8,6 +8,8 @@ Node.js, Python and cURL for Veo 3.1 API tasks. One BeatAPI key covers the workf
 
 <a href="https://www.youtube.com/watch?v=BYhIfQ7870c"><img src="https://i.ytimg.com/vi/BYhIfQ7870c/maxresdefault.jpg" width="360" alt="Watch the Veo 3.1 Lite and Fast pricing walkthrough on YouTube (3 minutes 40 seconds)"></a>
 
+[English](https://www.youtube.com/watch?v=BYhIfQ7870c) · [日本語](https://www.youtube.com/watch?v=Tl0ujaJB6yU) · [한국어](https://www.youtube.com/watch?v=6CG5aGpVqLs) · [Русский](https://www.youtube.com/watch?v=M7_XR5pS-v8)
+
 ## Budget an eight-second shot
 
 Native audio is included. Prices in USD per clip, checked [December 23, 2026](https://api.beatapi.io/v1/pricing).
