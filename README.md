@@ -1,0 +1,56 @@
+# Google Flow API Alternative powered by Veo 3.1
+
+[Explore the Veo 3.1 API](https://beatapi.io/veo-3.1-api) · [Google Flow API guide](https://beatapi.io/blog/google-flow-api) · [Request fields](https://beatapi.io/docs/api-reference/video-api/veo-3-1)
+
+Node.js, Python and cURL for Veo 3.1 API tasks. One BeatAPI key covers the workflow. Google Flow has no public API. This independent integration uses BeatAPI REST endpoints without Google subscription cookies, browser automation or a Google Cloud billing account.
+
+## Budget an eight-second shot
+
+Native audio is included. Prices in USD per clip, checked [December 23, 2026](https://api.beatapi.io/v1/pricing).
+
+| Tier | 720p | 1080p | 4K | 10 clips at 1080p | Vertex AI comparison for 10 |
+|---|---:|---:|---:|---:|---:|
+| Lite | $0.15 | $0.25 | $0.75 | $2.50 | $6.40 (60.9% less on BeatAPI) |
+| Fast | $0.30 | $0.40 | $0.90 | $4.00 | $9.60 (58.3% less on BeatAPI) |
+
+[Comparison assumptions](https://beatapi.io/blog/google-flow-api) exclude image generation. Failed Veo tasks receive a full automatic refund. A local timeout can leave a billable job running. Save the task ID before polling.
+
+## Make one clip
+
+Choose one example. Each submission is billable. Set `BEATAPI_API_KEY` in your server environment. Never put it in source control.
+
+### Node.js 22+
+
+Install with `npm install @beatapi/google-flow-api`. Save as `shot.mjs` and run `node shot.mjs`.
+
+```js
+import { estimate, video, wait } from '@beatapi/google-flow-api';
+console.log(estimate('lite', '720p', 1)); // offline
+const job = await video({prompt:'A paper kite rises above a pine forest, slow tilt up.', quality:'lite', resolution:'720p'});
+console.log(job.id);
+console.log(await wait(job.id));
+```
+
+### Python 3.10+
+
+From this checkout run `python -m pip install .` and then run the following script.
+
+```python
+from beatapi_google_flow import video, wait
+
+job = video("A paper kite rises above a pine forest, slow tilt up.", "lite", "720p")
+print(job["id"], flush=True)
+print(wait(job["id"]))
+```
+
+### cURL with Bash and jq
+
+Run `bash example.sh` from this checkout. To resume, supply the existing ID as the first argument. [Full cURL script](./example.sh) · [Agent skill](./SKILL.md)
+
+For image-to-video, pass a public HTTPS URL as `frame`. Both clients send `images: [frame]`. For raw requests use model `veo-3.1`, omit duration and specify quality explicitly. The API defaults to Fast while these clients default to Lite.
+
+## Local verification
+
+Run `npm test` and `python -m unittest discover -s tests`. No paid rendering is required.
+
+MIT license.

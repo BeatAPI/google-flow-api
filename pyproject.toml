@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "beatapi-google-flow"
+version = "0.1.0"
+description = "Google Flow API alternative for Veo 3.1 using BeatAPI"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+
+[project.urls]
+Homepage = "https://beatapi.io/veo-3.1-api"
+Documentation = "https://beatapi.io/docs/api-reference/video-api/veo-3-1"
+Source = "https://github.com/BeatAPI/google-flow-api"
+
+[tool.setuptools]
+py-modules = ["beatapi_google_flow"]
