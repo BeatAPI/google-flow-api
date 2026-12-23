@@ -6,6 +6,8 @@ Node.js, Python and cURL for Veo 3.1 API tasks. One BeatAPI key covers the workf
 
 [Read the Veo 3.1 pricing guide on GitBook](https://wmhub.gitbook.io/beatapi/model-guides/google-flow-api-veo-3-1-alternative-guide) · [Preview episode 13 on Spotify](https://open.spotify.com/embed/episode/6pMTWzcyttHGy3IdKzak3k)
 
+<a href="https://www.youtube.com/watch?v=BYhIfQ7870c"><img src="https://i.ytimg.com/vi/BYhIfQ7870c/maxresdefault.jpg" width="360" alt="Watch the Veo 3.1 Lite and Fast pricing walkthrough on YouTube (3 minutes 40 seconds)"></a>
+
 ## Budget an eight-second shot
 
 Native audio is included. Prices in USD per clip, checked [December 23, 2026](https://api.beatapi.io/v1/pricing).
@@ -50,6 +52,12 @@ print(wait(job["id"]))
 Run `bash example.sh` from this checkout. To resume, supply the existing ID as the first argument. [Full cURL script](./example.sh) · [Agent skill](./SKILL.md)
 
 For image-to-video, pass a public HTTPS URL as `frame`. Both clients send `images: [frame]`. For raw requests use model `veo-3.1`, omit duration and specify quality explicitly. The API defaults to Fast while these clients default to Lite.
+
+## Engineering guides
+
+- [Submit and poll a clip with cURL or Python](https://dev.to/beatapi_io/google-flow-api-alternative-run-veo-31-lite-fast-over-rest-at-up-to-609-off-vertex-ai-hk0) on DEV
+- [Handle retries with an idempotent TypeScript worker](https://vogueai.hashnode.dev/veo-3-1-async-video-api-architecture-handling-vertex-ai-429-quotas-http-410-deprecation-and-idempotent-typescript-workers) on Hashnode
+- [Compare the cost of ten 1080p clips](https://beatapi.substack.com/p/google-flow-api-alternative-a-practical) on Substack
 
 ## Local verification
 
