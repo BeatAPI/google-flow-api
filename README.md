@@ -65,4 +65,8 @@ For image-to-video, pass a public HTTPS URL as `frame`. Both clients send `image
 
 Run `npm test` and `python -m unittest discover -s tests`. No paid rendering is required.
 
+## Video examples
+
+[Veo 3.1 Prompts & Google Flow Video Prompts](https://github.com/BeatAPI/awesome-veo-3-1-prompts) features 220 community video cases, including 40 with creator prompt excerpts.
+
 MIT license.
